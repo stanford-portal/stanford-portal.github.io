@@ -13,14 +13,14 @@ In the schedule below, external affiliate and sponsor talks are highlighted in b
 |------|-------|---------|
 | Mar&nbsp;17 | TBD | TBD |
 | Mar&nbsp;10 | TBD | TBD |
-| **Mar&nbsp;3** | TBD | TBD |
+| **Mar&nbsp;3** | **TBD** | **TBD** |
 | Feb&nbsp;24 | TBD | TBD |
 | Feb&nbsp;17 | TBD | TBD |
 | Feb&nbsp;10 | TBD | TBD |
-| **Feb&nbsp;3** | TBD | TBD |
+| **Feb&nbsp;3** | **TBD** | **TBD** |
 | Jan&nbsp;27 | TBD | TBD |
 | Jan&nbsp;20 | TBD | TBD |
-| **Jan&nbsp;13** | TBD | TBD |
+| **Jan&nbsp;13** | **TBD** | **TBD** |
 | Jan&nbsp;6 | TBD | TBD |
 
 
