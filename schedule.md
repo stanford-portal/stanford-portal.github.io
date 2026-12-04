@@ -12,11 +12,11 @@ In the schedule below, external affiliate and sponsor talks are highlighted in b
 | Date | Topic | Speaker |
 |------|-------|---------|
 | Mar&nbsp;17 | TBD | TBD |
-| **Mar&nbsp;10** | **Scalable System Architecture for Multi-Tenant Agent Memory: CXL-based Tiering and Near-Memory Compression** | Yasmine Omri |
+| **Mar&nbsp;10** | **Scalable System Architecture for Multi-Tenant Agent Memory: CXL-based Tiering and Near-Memory Compression** | **Yasmine Omri** |
 | Mar&nbsp;3 | TBD | TBD |
 | Feb&nbsp;24 | TBD | TBD |
 | Feb&nbsp;17 | TBD | TBD |
-| **Feb&nbsp;10** | **Rewriting Layouts of Algebraic Data Types** | Chris Gyurgyik |
+| **Feb&nbsp;10** | **Rewriting Layouts of Algebraic Data Types** | **Chris Gyurgyik** |
 | Feb&nbsp;3 | TBD | TBD |
 | Jan&nbsp;27 | TBD | TBD |
 | Jan&nbsp;20 | HW/SW Co-design for State Space Models at the Edge  | Michael Oduoza |
