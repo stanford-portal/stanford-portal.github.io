@@ -11,7 +11,8 @@ In the schedule below, external affiliate and sponsor talks are highlighted in b
 
 | Date | Topic | Speaker |
 |------|-------|---------|
-| Mar&nbsp;17 | TBD | TBD |
+| Mar&nbsp;24 | Spring Break (no seminar) | TBD |
+| Mar&nbsp;17 | End of quarter (no seminar) | TBD |
 | **Mar&nbsp;10** | **Scalable System Architecture for Multi-Tenant Agent Memory: CXL-based Tiering and Near-Memory Compression** | **Yasmine Omri** |
 | Mar&nbsp;3 | TBD | TBD |
 | Feb&nbsp;24 | TBD | TBD |
