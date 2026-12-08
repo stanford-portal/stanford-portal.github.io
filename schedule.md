@@ -15,14 +15,14 @@ In the schedule below, external affiliate and sponsor talks are highlighted in b
 | Mar&nbsp;17 | End of quarter (no seminar) | TBD |
 | **Mar&nbsp;10** | **Scalable System Architecture for Multi-Tenant Agent Memory: CXL-based Tiering and Near-Memory Compression** | **Yasmine Omri** |
 | Mar&nbsp;3 | TBD | TBD |
-| Feb&nbsp;24 | TBD | TBD |
+| Feb&nbsp;24 | ReForm: Retention-Aware Number Formats and Compilation for Gain-Cell AI Accelerators | Juneseo Chang |
 | Feb&nbsp;17 | TBD | TBD |
 | **Feb&nbsp;10** | **Rewriting Layouts of Algebraic Data Types** | **Chris Gyurgyik** |
 | Feb&nbsp;3 | TBD | TBD |
 | Jan&nbsp;27 | TBD | TBD |
 | Jan&nbsp;20 | HW/SW Co-design for State Space Models at the Edge  | Michael Oduoza |
 | **Jan&nbsp;13** | **AGEN-Compiler: An Agent-Assisted Meta-Compiler for Neural Network Accelerators** | **Zhouhua Xie** |
-| Jan&nbsp;6 | Winter quarter planning and research updates from all students | TBD |
+| Jan&nbsp;6 | Winter quarter planning and research updates from all students |  |
 
 
 # Fall 2026
