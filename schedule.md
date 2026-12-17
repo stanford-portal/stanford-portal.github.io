@@ -22,7 +22,7 @@ In the schedule below, external affiliate and sponsor talks are highlighted in *
 | Jan&nbsp;27 | TBD | Samuel Kushnir |
 | Jan&nbsp;20 | HW/SW Co-design for State Space Models at the Edge  | Michael Oduoza |
 | **Jan&nbsp;13** | **AGEN-Compiler: An Agent-Assisted Meta-Compiler for Neural Network Accelerators** | **Zhouhua Xie** |
-| Jan&nbsp;6 | Winter quarter planning and research updates from all students |  |
+| Jan&nbsp;6 | Place and Pace: Megakernels for Low-Latency Inference on Chiplet GPUs | Sangeeta Chowdhary (AMD) |
 
 
 # Fall 2026
