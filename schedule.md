@@ -14,7 +14,7 @@ In the schedule below, external affiliate and sponsor talks are highlighted in *
 | Mar&nbsp;24 | Spring Break (no seminar) | TBD |
 | Mar&nbsp;17 | TBD | Sai Gautham Ravipati |
 | **Mar&nbsp;10** | **Scalable System Architecture for Multi-Tenant Agent Memory: CXL-based Tiering and Near-Memory Compression** | **Yasmine Omri** |
-| Mar&nbsp;3 | TBD | Gedeon Nyengele |
+| Mar&nbsp;3 | Generating device drivers for multiple operating systems from a single specification | Gedeon Nyengele |
 | Feb&nbsp;24 | ReForm: Retention-Aware Number Formats and Compilation for Gain-Cell AI Accelerators | Juneseo Chang |
 | Feb&nbsp;17 | VIOLA: A 49-Chiplet System with Heterogeneous On-Package Memory for Low-Latency Vision-Language-Action Inference | Christian Kubicka |
 | **Feb&nbsp;10** | **Rewriting Layouts of Algebraic Data Types** | **Chris Gyurgyik** |
