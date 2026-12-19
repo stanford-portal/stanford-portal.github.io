@@ -18,11 +18,11 @@ In the schedule below, external affiliate and sponsor talks are highlighted in *
 | Feb&nbsp;24 | ReForm: Retention-Aware Number Formats and Compilation for Gain-Cell AI Accelerators | Juneseo Chang |
 | Feb&nbsp;17 | VIOLA: A 49-Chiplet System with Heterogeneous On-Package Memory for Low-Latency Vision-Language-Action Inference | Christian Kubicka |
 | **Feb&nbsp;10** | **Rewriting Layouts of Algebraic Data Types** | **Chris Gyurgyik** |
-| Feb&nbsp;3 | TBD | Bo Wun Cheng |
+| Feb&nbsp;3 | Place and Pace: Megakernels for Low-Latency Inference on Chiplet GPUs| Sangeeta Chowdhary (AMD) |
 | Jan&nbsp;27 | TBD | Samuel Kushnir |
 | Jan&nbsp;20 | HW/SW Co-design for State Space Models at the Edge  | Michael Oduoza |
 | **Jan&nbsp;13** | **AGEN-Compiler: An Agent-Assisted Meta-Compiler for Neural Network Accelerators** | **Zhouhua Xie** |
-| Jan&nbsp;6 | Place and Pace: Megakernels for Low-Latency Inference on Chiplet GPUs | Sangeeta Chowdhary (AMD) |
+| Jan&nbsp;6 | Winter planning meeting |  |
 
 
 # Fall 2026
